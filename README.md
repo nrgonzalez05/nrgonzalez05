@@ -1,28 +1,19 @@
-
 # 👋 Hi, I'm Nicholas Raymond Gonzalez!
 
 ## 🎓 About Me
-I'm currently a **PhD Student in Political Science** at **Northwestern University**. My research focuses on:
-- 🏙 **Urban Politics**
-- 💰 **American Political Economy**
+I'm currently a **PhD Candidate in Political Science** at **Northwestern University**. My research focuses on:
 - 🗳 **Political Behavior**
-- 🎤 **Qualitative Methods**
-- ⚖ **Race and Class Inequality**
+- 🏙 **Urban Politics**
+- ⚖ **Race and Class**
+- 💰 **Political Economy**
+- 🎤 **Mixed Methods**
 
-
-## ⚡ Outside of Academia
-When I'm not researching, I enjoy:
-- 🥋 **Brazilian Jiu Jitsu**
-- 🎮 **Video games**
-- 🍽 **Food**
-- 🏈 **Football & Fútbol**
-- 🏎 **Motorsports**
+## 🥋 Outside of Academia
+When not researching, I'm usually "rolling" on the mats. I have been training Brazilian Jiu Jitsu for just about two years, exactly when I started my PhD, and am a blue belt under Jeff Serafin. I compete fairly often, and BJJ has become the part of my life helps me balances out all of my academic work. Beyond jiu-jitsu, I like video games, good food, football ( as well as fútbol), and motorsports.
 
 ## 🔗 Connect with Me
 You can follow me on:
 - 🟦 **[BlueSky](https://bsky.app/profile/nrgonzalez.bsky.social)**
-- 🐦 **[X](https://x.com/nrgonzalez05)(Twitter)**
+- 🐦 **[X (Twitter)](https://x.com/nrgonzalez05)**
 
 Thanks for stopping by! 🚀
-
-
